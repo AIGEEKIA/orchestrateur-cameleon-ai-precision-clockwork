@@ -1,0 +1,16 @@
+{
+  "nom_projet": "Auto-Construction et Lancement du Portfolio",
+  "mission_actuelle": "",
+  "phase_actuelle": "en_attente",
+  "etat_systeme": "operationnel",
+  "taches_completes": 46,
+  "prochaines_taches": [],
+  "derniere_tache_terminee": "Ajouter un titre 'Mon Portfolio' dans le body de 'index.html'",
+  "outils_disponibles": [
+    "creer_fichier",
+    "ecrire_dans_fichier",
+    "lire_contenu_fichier",
+    "ajouter_au_fichier",
+    "supprimer_fichier"
+  ]
+}
